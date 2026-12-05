@@ -84,8 +84,8 @@ function formValidateRegister(){
 
     let email=document.getElementById("email").value;
     let emailSpan=document.getElementById("emailspan");
-    if(!email.endsWith("@gmail.com")){
-        emailSpan.innerText="Email should end with '@gmail.com'";
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+        emailSpan.innerText="Enter a valid email address";
         return false;
     }else{
         emailSpan.innerText="";
@@ -93,8 +93,8 @@ function formValidateRegister(){
 
     let phone=document.getElementById("phone").value;
     let phoneSpan=document.getElementById("phonespan");
-    if(!/^\d{11}$/.test(phone)){
-        phoneSpan.innerText="Phone number should contain 11 digits.";
+    if(!/^01[3-9][0-9]{8}$/.test(phone)){
+        phoneSpan.innerText="Enter a valid phone number";
         return false;
     }else{
         phoneSpan.innerText="";
@@ -119,7 +119,7 @@ function formValidateRegister(){
 
     let strongpassSpan=document.getElementById("strongpassspan");
     if(!smallaphabet || !capalphabet || !number || !special){
-        strongpassSpan.innerText="Password should contain small letters, capital letters, numbers and special characters (@ or # or &)";
+        strongpassSpan.innerText="Password must contain small letters, capital letters, numbers and special characters (@ or # or &)";
         return false;
     }else{
         strongpassSpan.innerText="";

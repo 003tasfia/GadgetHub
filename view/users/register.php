@@ -31,26 +31,26 @@
             <h2 id="cardtitlelogin">Create your account</h2>
             <p id="cardtitleloginp">Join GadgetHub for smarter shopping</p>
 
-            <form onsubmit="return formValidateRegister()" action="" method="post">
+            <form onsubmit="return formValidateRegister()" action="../../controller/registerformcontroller.php" method="post">
                 <label class="emailpasslogin" for="fname">Full name</label>
-                <input class="textpasslogin" type="text" id="fname" placeholder="Enter your name" required>
-                <span id="fnamespan" style="color:red; font-weight:bold;"></span>
+                <input class="textpasslogin" type="text" id="fname" name="name" value="<?php echo $_GET['nameValue'] ?? '' ?>" placeholder="Enter your name" required>
+                <span id="fnamespan" style="color:red; font-weight:bold;"><?php echo $_GET['nameErr'] ?? '' ?></span> 
                 <br>
                 <label class="emailpasslogin" for="email">Email Address</label>
-                <input class="textpasslogin" type="email" id="email" placeholder="Enter your Email" required>
-                <span id="emailspan" style="color:red; font-weight:bold;"></span>
+                <input class="textpasslogin" type="email" id="email" name="email" value="<?php echo $_GET['emailValue'] ?? '' ?>" placeholder="Enter your Email" required>
+                <span id="emailspan" style="color:red; font-weight:bold;"><?php echo $_GET['emailErr'] ?? '' ?></span>
                 <br>
                 <label class="emailpasslogin" for="phone">Phone Number</label>
-                <input class="textpasslogin" type="number" id="phone" placeholder="Enter your phone number" required> 
-                <span id="phonespan" style="color:red; font-weight:bold;"></span>
+                <input class="textpasslogin" type="text" id="phone" name="phone" value="<?php echo $_GET['phoneValue'] ?? '' ?>" placeholder="Enter your phone number" required> 
+                <span id="phonespan" style="color:red; font-weight:bold;"><?php echo $_GET['phoneErr'] ?? '' ?></span>
                 <br>
                 <label class="emailpasslogin" for="password">Password</label>
-                <input class="textpasslogin" type="password" id="password" placeholder="Enter your password" required>
-                <span id="strongpassspan" style="color:red; font-weight:bold;"></span>
+                <input class="textpasslogin" type="password" id="password" name="password" value="<?php echo $_GET['passwordValue'] ?? '' ?>" placeholder="Enter your password" required>
+                <span id="strongpassspan" style="color:red; font-weight:bold;"><?php echo $_GET['passwordErr'] ?? '' ?></span>
                 <br>
                 <label class="emailpasslogin" for="confirmpass">Confirm Password</label>
-                <input class="textpasslogin" type="password" id="confirmpass" placeholder="Confirm password" required>
-                <span id="passspan" style="color:red; font-weight:bold;"></span>
+                <input class="textpasslogin" type="password" id="confirmpass" name="confirmpass" value="<?php echo $_GET['confirmpassValue'] ?? '' ?>" placeholder="Confirm password" required>
+                <span id="passspan" style="color:red; font-weight:bold;"><?php echo $_GET['confirmpassErr'] ?? '' ?></span>
                 <br>
                 <input id="loginsubmit" type="submit" value="Create account">
             </form>
