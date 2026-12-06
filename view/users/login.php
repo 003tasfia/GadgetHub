@@ -31,13 +31,14 @@
             <h2 id="cardtitlelogin">Welcome back</h2>
             <p id="cardtitleloginp">Sign in to continue to your GadgetHub account.</p>
 
-            <form onsubmit="return formValidateLogin()" action="" method="post">
+            <form onsubmit="return formValidateLogin()" action="../../controller/loginformcontroller.php" method="post">
                 <label class="emailpasslogin" for="email">Email</label>
-                <input class="textpasslogin" type="text" id="email" placeholder="Enter your email">
-                <span id="emailspan" style="color:red; font-weight:bold;"></span>
+                <input class="textpasslogin" type="text" id="email" name="email" value="<?php echo $_GET['emailValue'] ?? '' ?>" placeholder="Enter your email">
+                <span id="emailspan" style="color:red; font-weight:bold;"><?php echo $_GET['emailErr'] ?? '' ?></span>
                 <br>
                 <label class="emailpasslogin" for="password">Password</label>
-                <input class="textpasslogin" type="password" id="password" placeholder="Enter your password">
+                <input class="textpasslogin" type="password" id="password" name="password" value="<?php echo $_GET['passwordValue'] ?? '' ?>" placeholder="Enter your password">
+                <span id="passwordspan" style="color:red; font-weight:bold;"><?php echo $_GET['passwordErr'] ?? '' ?></span>
                 <br>
                 <input type="checkbox" id="remember">
                 <label id="rememberme" for="remember">Remember me</label>

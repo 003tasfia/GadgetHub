@@ -69,6 +69,15 @@ function formValidateLogin(){
         emailSpan.innerText="";
     }
 
+    let pass=document.getElementById("password").value;
+    let passspan=document.getElementById("passwordspan");
+    if(pass === ""){
+        passspan.innerText="Password is required";
+        return false;
+    }else{
+        passspan.innerText="";
+    }
+
     return true;
 }
 
