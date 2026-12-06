@@ -72,15 +72,19 @@
                         <div>
                         <label class="addlabel" for="category">Category</label>
                         <input class="addtext" type="text" id="category" required>
+                        <span id="categoryspan" style="color:red; font-weight:bold;"></span>
                         <label class="addlabel" for="price">Selling Price (BDT)</label>
                         <input class="addtext" type="number" id="price" required>
+                        <span id="pricespan" style="color:red; font-weight:bold;"></span>
                         <label class="addlabel" for="stockquan">Stock Quantity</label>
                         <input class="addtext" type="number" id="stockquan" required>
+                        <span id="quantityspan" style="color:red; font-weight:bold;"></span>
                         </div>
 
                         <div>
                             <label class="addlabel" for="brand">Brand</label>
-                            <input class="addtext" type="text" id="band" required>
+                            <input class="addtext" type="text" id="brand" required>
+                            <span id="brandspan" style="color:red; font-weight:bold;"></span>
                             <label class="addlabel" for="warranty">Warranty</label>
                             <input class="addtext" type="number" id="warranty" required>
                             <span id="warrantyspan" style="color:red; font-weight:bold;"></span>

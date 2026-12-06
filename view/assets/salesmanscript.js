@@ -1,8 +1,14 @@
 function formValidateAdd(){
     let nameSpan=document.getElementById("productnamespan");
     let name=document.getElementById("productname").value;
-    if((name.length<5) || (name.length>50)){
-        nameSpan.innerText="Product Name should contain atleast 5 and maximum 50 characters.";
+    if(name === ""){
+        nameSpan.innerText="Name is required";
+        return false;
+    }else{
+        nameSpan.innerText="";
+    }
+    if((name.length<10)){
+        nameSpan.innerText="Product Name should contain atleast 10 characters";
         return false;
     }else{
         nameSpan.innerText="";
@@ -10,8 +16,14 @@ function formValidateAdd(){
 
     let textarea=document.getElementById("addtextarea").value;
     let textareaSpan=document.getElementById("textareaspan");
-    if((textarea.length<5) || (textarea.length>200)){
-        textareaSpan.innerText="Product description should contain atleast 5 and maximum 200 characters.";
+    if(textarea === ""){
+        textareaSpan.innerText="Description of the product is required";
+        return false;
+    }else{
+        textareaSpan.innerText="";
+    }
+    if((textarea.length<5) || (textarea.length>2000)){
+        textareaSpan.innerText="Product description should contain atleast 5 and maximum 2000 characters.";
         return false;
     }else{
         textareaSpan.innerText="";
@@ -19,11 +31,61 @@ function formValidateAdd(){
 
     let warranty=document.getElementById("warranty").value;
     let warrantySpan=document.getElementById("warrantyspan");
+    if(warranty === ""){
+        warrantySpan.innerText="Name is required";
+        return false;
+    }else{
+        warrantySpan.innerText="";
+    }
     if((warranty<0) || (warranty>60)){
         warrantySpan.innerText="Warranty should be from 0 to 60 months";
         return false;
     }else{
         warrantySpan.innerText="";
+    }
+
+    let category=document.getElementById("category").value;
+    let categorySpan=document.getElementById("categoryspan");
+    if(category === ""){
+        categorySpan.innerText="Category is required";
+        return false;
+    }else{
+        categorySpan.innerText="";
+    }
+
+    category = category.toLowerCase();
+    if(category !== "smartphone" || category !== "wearables" || category !== "laptop" || category !== "audio" || category !== "accessories"){
+        categorySpan.innerText="Category must be in between Smartphone, Wearables, Laptop, Audio, Accessories";
+        return false;
+    }else{
+        categorySpan.innerText="";
+    }
+
+    let price=document.getElementById("price").value;
+    let priceSpan=document.getElementById("pricespan");
+    if(price === ""){
+        priceSpan.innerText="Price is required";
+        return false;
+    }else{
+        priceSpan.innerText="";
+    }
+
+    let quantity=document.getElementById("stockquan").value;
+    let quanSpan=document.getElementById("quantityspan");
+    if(quantity === ""){
+        quanSpan.innerText="Stock quantity is required";
+        return false;
+    }else{
+        quanSpan.innerText="";
+    }
+
+    let brand=document.getElementById("brand").value;
+    let brandSpan=document.getElementById("brandspan");
+    if(brand === ""){
+        brandSpan.innerText="Category is required";
+        return false;
+    }else{
+        brandSpan.innerText="";
     }
 
     return true;
