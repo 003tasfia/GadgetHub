@@ -62,31 +62,31 @@
                     <form onsubmit="return formValidateAdd()" action="../../../controller/addeditformcontroller.php" id="addform" method="post">
                         <div id="namedes">
                         <label class="addlabel" for="productname">Products Name</label>
-                        <input class="addtext" type="text" id="productname" required>
+                        <input class="addtext" type="text" id="productname" name="productname" required>
                         <span id="productnamespan" style="color:red; font-weight:bold;"></span>
                         <label class="addlabel" for="description">Description</label>
-                        <textarea id="addtextarea" class="addtext" cols="30" rows="10" required></textarea>
+                        <textarea id="addtextarea" name="textarea" class="addtext" cols="30" rows="10" required></textarea>
                         <span id="textareaspan" style="color:red; font-weight:bold;"></span>
                         </div>
 
                         <div>
                         <label class="addlabel" for="category">Category</label>
-                        <input class="addtext" type="text" id="category" required>
+                        <input class="addtext" type="text" id="category" name="category" required>
                         <span id="categoryspan" style="color:red; font-weight:bold;"></span>
                         <label class="addlabel" for="price">Selling Price (BDT)</label>
-                        <input class="addtext" type="number" id="price" required>
+                        <input class="addtext" type="number" id="price" name="price" required>
                         <span id="pricespan" style="color:red; font-weight:bold;"></span>
                         <label class="addlabel" for="stockquan">Stock Quantity</label>
-                        <input class="addtext" type="number" id="stockquan" required>
+                        <input class="addtext" type="number" id="stockquan" name="stockquan" required>
                         <span id="quantityspan" style="color:red; font-weight:bold;"></span>
                         </div>
 
                         <div>
                             <label class="addlabel" for="brand">Brand</label>
-                            <input class="addtext" type="text" id="brand" required>
+                            <input class="addtext" type="text" id="brand" name="brand" required>
                             <span id="brandspan" style="color:red; font-weight:bold;"></span>
                             <label class="addlabel" for="warranty">Warranty</label>
-                            <input class="addtext" type="number" id="warranty" required>
+                            <input class="addtext" type="number" id="warranty" name="warranty" required>
                             <span id="warrantyspan" style="color:red; font-weight:bold;"></span>
                         </div>
 
