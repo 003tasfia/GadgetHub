@@ -59,7 +59,7 @@
                 </div>
 
                 <div>
-                    <form onsubmit="return formValidateAdd()" action="../../../controller/addeditformcontroller.php" id="addform" method="post">
+                    <form onsubmit="return formValidateAdd()" action="../../../controller/addformcontroller.php" id="addform" method="post">
                         <div id="namedes">
                         <label class="addlabel" for="productname">Products Name</label>
                         <input class="addtext" type="text" id="productname" name="productname" required>
