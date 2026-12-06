@@ -22,8 +22,8 @@ function formValidateAdd(){
     }else{
         textareaSpan.innerText="";
     }
-    if((textarea.length<5) || (textarea.length>2000)){
-        textareaSpan.innerText="Product description should contain atleast 5 and maximum 2000 characters.";
+    if(textarea.length<50){
+        textareaSpan.innerText="Product description should contain atleast 50 characters.";
         return false;
     }else{
         textareaSpan.innerText="";
