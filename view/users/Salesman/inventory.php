@@ -24,10 +24,10 @@
 
     <div id="navi">
     <nav>
-        <div id="dash"><a class="navs" href="salesmandash.html">Overview</a></div>
-        <div id="inventory"><a id="select" class="navs" href="inventory.html">Inventory</a></div>
-        <div id="notification"><a class="navs" href="notification.html">Notification</a></div>
-        <div id="manage"><a class="navs" href="manageprofile.html">Manage Profile</a></div>
+        <div id="dash"><a class="navs" href="salesmandash.php">Overview</a></div>
+        <div id="inventory"><a id="select" class="navs" href="inventory.php">Inventory</a></div>
+        <div id="notification"><a class="navs" href="notification.php">Notification</a></div>
+        <div id="manage"><a class="navs" href="manageprofile.php">Manage Profile</a></div>
     </nav>
     </div>
 
@@ -47,7 +47,7 @@
                 <p id="pageintro">Here's what's in the inventory</p>
             </div>
             <div id="signoutdiv">
-                <a id="signout" href="../../index.html">Sign out</a>
+                <a id="signout" href="../../index.php">Sign out</a>
             </div>
         </header>
 
@@ -104,7 +104,7 @@
                 <h3>Product Inventory</h3>
             </div>
             <div>
-                <a id="addpro" href="add.html">Add Product</a>
+                <a id="addpro" href="add.php">Add Product</a>
             </div>
             </section>
 
@@ -153,7 +153,7 @@
                         <td class="inventorytd">84,990</td>
                         <td class="inventorytd">42</td>
                         <td class="inventorytd"><div>In Stock</div></td>
-                        <td class="inventorytd"><a href="edit.html">Edit</a><button class="deletebutton">Delete</button></td>
+                        <td class="inventorytd"><a href="edit.php">Edit</a><button class="deletebutton">Delete</button></td>
                     </tr>
                     <tr class="inventorytr">
                         <td class="inventorytd"><b>AeroBook 14</b></td>
@@ -161,7 +161,7 @@
                         <td class="inventorytd">112,000</td>
                         <td class="inventorytd">3</td>
                         <td class="inventorytd"><div>Low Stock</div></td>
-                        <td class="inventorytd"><a href="edit.html">Edit</a><button class="deletebutton">Delete</button></td>
+                        <td class="inventorytd"><a href="edit.php">Edit</a><button class="deletebutton">Delete</button></td>
                     </tr>
                     <tr class="inventorytr">
                         <td class="inventorytd"><b>Studio Buds</b></td>
@@ -169,7 +169,7 @@
                         <td class="inventorytd">8,490</td>
                         <td class="inventorytd">0</td>
                         <td class="inventorytd"><div>Out of Stock</div></td>
-                        <td class="inventorytd"><a href="edit.html">Edit</a><button class="deletebutton">Delete</button></td>
+                        <td class="inventorytd"><a href="edit.php">Edit</a><button class="deletebutton">Delete</button></td>
                     </tr>
                 </table>
             </div>

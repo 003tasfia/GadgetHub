@@ -25,10 +25,10 @@
 
     <div id="navi">
     <nav>
-        <div id="dash"><a class="navs" href="salesmandash.html">Overview</a></div>
-        <div id="inventory"><a id="select" class="navs" href="inventory.html">Inventory</a></div>
-        <div id="notification"><a class="navs" href="notification.html">Notification</a></div>
-        <div id="manage"><a class="navs" href="manageprofile.html">Manage Profile</a></div>
+        <div id="dash"><a class="navs" href="salesmandash.php">Overview</a></div>
+        <div id="inventory"><a id="select" class="navs" href="inventory.php">Inventory</a></div>
+        <div id="notification"><a class="navs" href="notification.php">Notification</a></div>
+        <div id="manage"><a class="navs" href="manageprofile.php">Manage Profile</a></div>
     </nav>
     </div>
 
@@ -48,7 +48,7 @@
                 <p id="pageintro">Here's what there will be new in the inventory</p>
             </div>
             <div id="signoutdiv">
-                <a id="signout" href="../../index.html">Sign out</a>
+                <a id="signout" href="../../index.php">Sign out</a>
             </div>
         </header>
 

@@ -47,7 +47,7 @@
                 <input id="loginsubmit" type="submit" value="Sign in">
             </form>
             <p id="newto">New to GadgetHub?<br>
-            <a id="createaccount" href="register.html">Create Account</a></p>
+            <a id="createaccount" href="register.php">Create Account</a></p>
         </div>
     </section>
 </body>

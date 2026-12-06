@@ -55,7 +55,7 @@
                 <input id="loginsubmit" type="submit" value="Create account">
             </form>
             <p id="newto">Already have an account?<br>
-            <a id="createaccount" href="login.html">Sign in</a>
+            <a id="createaccount" href="login.php">Sign in</a>
             </p>
         </div>
     </section>

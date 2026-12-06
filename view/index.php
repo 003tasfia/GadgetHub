@@ -15,8 +15,8 @@
         </div>
 
         <section id="indexheadnav">
-            <div><a class="indexa" id="indexregister" href="users/register.html">Register</a></div>
-            <div><a class="indexa" id="indexsignin" href="users/login.html">Sign in</a></div>
+            <div><a class="indexa" id="indexregister" href="users/register.php">Register</a></div>
+            <div><a class="indexa" id="indexsignin" href="users/login.php">Sign in</a></div>
         </section>
     </header>
 
@@ -75,7 +75,7 @@
     <section class="indexsection">
         <div id="trending">
         <h1>Trending right now</h1>
-        <a class="indexa" href="users/login.html">View all products</a>
+        <a class="indexa" href="users/login.php">View all products</a>
         </div>
         <section id="trendingproducts">
         <div class="productinfo">
