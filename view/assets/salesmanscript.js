@@ -53,8 +53,7 @@ function formValidateAdd(){
         categorySpan.innerText="";
     }
 
-    category = category.toLowerCase();
-    if(category !== "smartphone" || category !== "wearables" || category !== "laptop" || category !== "audio" || category !== "accessories"){
+    if(!(category === "Smartphone" || category === "Wearables" || category === "Laptop" || category === "Audio" || category === "Accessories")){
         categorySpan.innerText="Category must be in between Smartphone, Wearables, Laptop, Audio, Accessories";
         return false;
     }else{

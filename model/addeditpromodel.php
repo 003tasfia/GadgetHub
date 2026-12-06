@@ -30,7 +30,7 @@ class userModel{
         if($category === ""){
             $categoryErr = "Category is required";
         }else{
-        if(strtolower($category) === "smartphone" || strtolower($category) === "laptop" || strtolower($category) === "wearables" || strtolower($category) === "audio" || strtolower($category) === "accessories"){
+        if(!(strtolower($category) === "smartphone" || strtolower($category) === "laptop" || strtolower($category) === "wearables" || strtolower($category) === "audio" || strtolower($category) === "accessories")){
             $categoryErr = "Category must be in between Smartphone, Wearables, Laptop, Audio, Accessories";
         }
         }

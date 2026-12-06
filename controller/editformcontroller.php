@@ -1,5 +1,5 @@
 <?php
-require_once("../model/editpromodel.php");
+require_once("../model/addeditpromodel.php");
 $modelObj = new userModel();
 $errors_and_values = $modelObj -> validateform($_POST["productname"], $_POST["textarea"], $_POST["category"], $_POST["price"], $_POST["stockquan"], $_POST["brand"], $_POST["warranty"]);
 extract($errors_and_values['errors']);

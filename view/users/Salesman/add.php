@@ -62,32 +62,32 @@
                     <form onsubmit="return formValidateAdd()" action="../../../controller/addformcontroller.php" id="addform" method="post">
                         <div id="namedes">
                         <label class="addlabel" for="productname">Products Name</label>
-                        <input class="addtext" type="text" id="productname" name="productname" required>
-                        <span id="productnamespan" style="color:red; font-weight:bold;"></span>
+                        <input class="addtext" type="text" id="productname" name="productname" value="<?php echo $_GET['nameValue'] ?? '' ?>" required>
+                        <span id="productnamespan" style="color:red; font-weight:bold;"><?php echo $_GET['nameErr'] ?? '' ?></span>
                         <label class="addlabel" for="description">Description</label>
-                        <textarea id="addtextarea" name="textarea" class="addtext" cols="30" rows="10" required></textarea>
-                        <span id="textareaspan" style="color:red; font-weight:bold;"></span>
+                        <input type="text" id="addtextarea" name="textarea" class="addtext" value="<?php echo $_GET['areaValue'] ?? '' ?>" required>
+                        <span id="textareaspan" style="color:red; font-weight:bold;"><?php echo $_GET['areaErr'] ?? '' ?></span>
                         </div>
 
                         <div>
                         <label class="addlabel" for="category">Category</label>
-                        <input class="addtext" type="text" id="category" name="category" required>
-                        <span id="categoryspan" style="color:red; font-weight:bold;"></span>
+                        <input class="addtext" type="text" id="category" name="category" value="<?php echo $_GET['categoryValue'] ?? '' ?>" required>
+                        <span id="categoryspan" style="color:red; font-weight:bold;"><?php echo $_GET['categoryErr'] ?? '' ?></span>
                         <label class="addlabel" for="price">Selling Price (BDT)</label>
-                        <input class="addtext" type="number" id="price" name="price" required>
-                        <span id="pricespan" style="color:red; font-weight:bold;"></span>
+                        <input class="addtext" type="number" id="price" name="price" value="<?php echo $_GET['priceValue'] ?? '' ?>" required>
+                        <span id="pricespan" style="color:red; font-weight:bold;"><?php echo $_GET['priceErr'] ?? '' ?></span>
                         <label class="addlabel" for="stockquan">Stock Quantity</label>
-                        <input class="addtext" type="number" id="stockquan" name="stockquan" required>
-                        <span id="quantityspan" style="color:red; font-weight:bold;"></span>
+                        <input class="addtext" type="number" id="stockquan" name="stockquan" value="<?php echo $_GET['stockValue'] ?? '' ?>" required>
+                        <span id="quantityspan" style="color:red; font-weight:bold;"><?php echo $_GET['stockErr'] ?? '' ?></span>
                         </div>
 
                         <div>
                             <label class="addlabel" for="brand">Brand</label>
-                            <input class="addtext" type="text" id="brand" name="brand" required>
-                            <span id="brandspan" style="color:red; font-weight:bold;"></span>
+                            <input class="addtext" type="text" id="brand" name="brand" value="<?php echo $_GET['brandValue'] ?? '' ?>" required>
+                            <span id="brandspan" style="color:red; font-weight:bold;"><?php echo $_GET['brandErr'] ?? '' ?></span>
                             <label class="addlabel" for="warranty">Warranty(Months)</label>
-                            <input class="addtext" type="number" id="warranty" name="warranty" required>
-                            <span id="warrantyspan" style="color:red; font-weight:bold;"></span>
+                            <input class="addtext" type="number" id="warranty" name="warranty" value="<?php echo $_GET['warrantyValue'] ?? '' ?>" required>
+                            <span id="warrantyspan" style="color:red; font-weight:bold;"><?php echo $_GET['warrantyErr'] ?? '' ?></span>
                         </div>
 
                             <label class="addlabel" for="productimg">Product Image</label>
