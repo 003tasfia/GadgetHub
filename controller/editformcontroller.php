@@ -9,6 +9,6 @@ if($nameErr === "" && $areaErr === "" && $categoryErr === "" && $priceErr === ""
     header("Location: ../view/users/Salesman/edit.php");
     //add the product in db
 }else{
-    header("Location: ../view/users/Salesman/add.php?nameErr=$nameErr&areaErr=$areaErr&categoryErr=$categoryErr&priceErr=$priceErr&stockErr=$stockErr&brandErr=$brandErr&warrantyErr=$warrantyErr&nameValue=$nameValue&areaValue=$areaValue&categoryValue=$categoryValue&priceValue=$priceValue&stockValue=$stockValue&brandValue=$brandValue&warrantyValue=$warrantyValue");
+    header("Location: ../view/users/Salesman/edit.php?nameErr=$nameErr&areaErr=$areaErr&categoryErr=$categoryErr&priceErr=$priceErr&stockErr=$stockErr&brandErr=$brandErr&warrantyErr=$warrantyErr&nameValue=$nameValue&areaValue=$areaValue&categoryValue=$categoryValue&priceValue=$priceValue&stockValue=$stockValue&brandValue=$brandValue&warrantyValue=$warrantyValue");
 }
 ?>
