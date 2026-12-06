@@ -32,6 +32,12 @@ function formValidateAdd(){
 function formValidateManage(){
     let fname=document.getElementById("fname").value;
     let fnameSpan=document.getElementById("fnamespan");
+    if(fname === ""){
+        fnameSpan.innerText="Name is required";
+        return false;
+    }else{
+        fnameSpan.innerText="";
+    }
     if((fname.length<5) || (fname.length>50)){
         fnameSpan.innerText="Name should have atleast 5 and maximum 50 characters.";
         return false;
@@ -41,8 +47,14 @@ function formValidateManage(){
 
     let email=document.getElementById("email").value;
     let emailSpan=document.getElementById("emailspan");
-    if(!email.endsWith("@gmail.com")){
-        emailSpan.innerText="Email should end with '@gmail.com'";
+    if(email === ""){
+        emailSpan.innerText="Email is required";
+        return false;
+    }else{
+        emailSpan.innerText="";
+    }
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+        emailSpan.innerText="Enter a valid email";
         return false;
     }else{
         emailSpan.innerText="";
@@ -50,8 +62,14 @@ function formValidateManage(){
 
     let phone=document.getElementById("phoneno").value;
     let phoneSpan=document.getElementById("phonespan");
-    if(!/^\d{11}$/.test(phone)){
-        phoneSpan.innerText="Phone number should contain 11 digits.";
+    if(phone === ""){
+        phoneSpan.innerText="Phone number is required";
+        return false;
+    }else{
+        phoneSpan.innerText="";
+    }
+    if(!/^01[3-9][0-9]{8}$/.test(phone)){
+        phoneSpan.innerText="Enter a valid phone number";
         return false;
     }else{
         phoneSpan.innerText="";
@@ -62,8 +80,14 @@ function formValidateManage(){
 function formValidateLogin(){
     let email=document.getElementById("email").value;
     let emailSpan=document.getElementById("emailspan");
-    if(!email.endsWith("@gmail.com")){
-        emailSpan.innerText="Email should end with '@gmail.com'";
+    if(email === ""){
+        emailSpan.innerText="Email is required";
+        return false;
+    }else{
+        emailSpan.innerText="";
+    }
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+        emailSpan.innerText="Enter a valid email";
         return false;
     }else{
         emailSpan.innerText="";
@@ -93,6 +117,12 @@ function formValidateRegister(){
 
     let email=document.getElementById("email").value;
     let emailSpan=document.getElementById("emailspan");
+    if(email === ""){
+        emailSpan.innerText="Email is required";
+        return false;
+    }else{
+        emailSpan.innerText="";
+    }
     if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
         emailSpan.innerText="Enter a valid email address";
         return false;
@@ -102,6 +132,12 @@ function formValidateRegister(){
 
     let phone=document.getElementById("phone").value;
     let phoneSpan=document.getElementById("phonespan");
+    if(phone === ""){
+        phoneSpan.innerText="Phone number is required";
+        return false;
+    }else{
+        phoneSpan.innerText="";
+    }
     if(!/^01[3-9][0-9]{8}$/.test(phone)){
         phoneSpan.innerText="Enter a valid phone number";
         return false;
