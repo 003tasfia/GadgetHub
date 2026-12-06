@@ -55,21 +55,21 @@
         <section id="'main">
             <section id="whitecardmanage">
                 <h4 id="cardtitle">Personal Information</h4>
-                <form onsubmit="return formValidateManage()" id="addform" method="post">
+                <form onsubmit="return formValidateManage()" action="../../../controller/salesmanageprofileformcontroller.php" id="addform" method="post">
                     <div id="namedes">
                         <label class="addlabel" for="fname">Full Name</label>
-                        <input class="addtext" type="text" id="fname" required>
-                        <span id="fnamespan" style="color:red; font-weight:bold;"></span>
+                        <input class="addtext" type="text" id="fname" name="fname" value="<?php echo $_GET['nameValue'] ?? '' ?>" required>
+                        <span id="fnamespan" style="color:red; font-weight:bold;"><?php echo $_GET['nameErr'] ?? '' ?></span>
                     <div>
                         <label class="addlabel" for="email">Email</label>
-                        <input class="addtext" type="email" id="email" required>
-                        <span id="emailspan" style="color:red; font-weight:bold;"></span>
+                        <input class="addtext" type="email" id="email" name="email" value="<?php echo $_GET['emailValue'] ?? '' ?>" required>
+                        <span id="emailspan" style="color:red; font-weight:bold;"><?php echo $_GET['emailErr'] ?? '' ?></span>
                     </div>
 
                     <div>
                         <label class="addlabel" for="phoneno">Phone Number</label>
-                        <input class="addtext" type="text" id="phoneno" required>
-                        <span id="phonespan" style="color:red; font-weight:bold;"></span>
+                        <input class="addtext" type="text" id="phoneno" name="phone" value="<?php echo $_GET['phoneValue'] ?? '' ?>" required>
+                        <span id="phonespan" style="color:red; font-weight:bold;"><?php echo $_GET['phoneErr'] ?? '' ?></span>
                     </div>
                     </div>
                     
