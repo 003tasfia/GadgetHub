@@ -480,14 +480,12 @@ add,edit,manageprofile
 }
 
 .notiftitle{
-    grid-column: 2;
     grid-row: 1;
     font-size: 12px;
     color: #111827;
 }
 
 .notiftext{
-    grid-column: 2;
     grid-row: 2;
     font-size: 10px;
     color: #6b7280;
