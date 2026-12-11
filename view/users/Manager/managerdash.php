@@ -24,7 +24,7 @@
 
     <div id="navi">
     <nav>
-        <div id="dash"><a id="select" class="navs" href="salesmandash.php">Overview</a></div>
+        <div id="dash"><a id="select" class="navs" href="managerdash.php">Overview</a></div>
         <div id="inventory"><a class="navs" href="inventory.php">Inventory</a></div>
         <div id="notification"><a class="navs" href="order.php">Customer Order</a></div>
         <div id="manage"><a class="navs" href="manageprofile.php">Manage Profile</a></div>
@@ -142,19 +142,41 @@
 
             <section id="secondsec">
             <div id="proinven">
-                <h3>Notification Overview</h3>
+                <h3>Customer Order Overview</h3>
             </div>
             <div>
-                <a id="addpro" href="notification.php">Explore</a>
+                <a id="addpro" href="order.php">Explore</a>
             </div>
             </section>
 
-            <div id="noticollections">
-            <section class="noticard">
-                <div class="notititle"><strong>Low Stock Alert</strong></div>
-                <div class="notitext">Aerobook 14 is down to 3 units. Consider restocking.</div>
-                <div class="time"></div>
-            </section>
+            <div id="table">
+                <table id="inventorytable">
+                    <tr class="inventorytr">
+                        <th class="inventoryth">ORDER ID</th>
+                        <th class="inventoryth">CUSTOMER</th>
+                        <th class="inventoryth">PLACED</th>
+                        <th class="inventoryth">ITEMS</th>
+                        <th class="inventoryth">TOTAL</th>
+                        <th class="inventoryth">STATUS</th>
+                    </tr>
+                    <tr class="inventorytr">
+                        <td class="inventorytd"><b>GH-40841</b></td>
+                        <td class="inventorytd">Mr. Rahman</td>
+                        <td class="inventorytd">Wednesday, 10.42 AM</td>
+                        <td class="inventorytd">4</td>
+                        <td class="inventorytd"><div>34,500</div></td>
+                        <td class="inventorytd"><div>Pending</div></td>
+                    </tr>
+                    <tr class="inventorytr">
+                        <td class="inventorytd"><b>GH-40841</b></td>
+                        <td class="inventorytd">Mr. Rahman</td>
+                        <td class="inventorytd">Wednesday, 10.42 AM</td>
+                        <td class="inventorytd">4</td>
+                        <td class="inventorytd"><div>34,500</div></td>
+                        <td class="inventorytd"><div>Pending</div></td>
+                    </tr>
+                </table>
+            </div>
         </section>
     </section>
 </body>

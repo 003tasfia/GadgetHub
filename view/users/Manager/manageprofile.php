@@ -25,7 +25,7 @@
 
     <div id="navi">
     <nav>
-        <div id="dash"><a class="navs" href="salesmandash.php">Overview</a></div>
+        <div id="dash"><a class="navs" href="managerdash.php">Overview</a></div>
         <div id="inventory"><a class="navs" href="inventory.php">Inventory</a></div>
         <div id="notification"><a class="navs" href="order.php">Customer Order</a></div>
         <div id="manage"><a id="select" class="navs" href="manageprofile.php">Manage Profile</a></div>
