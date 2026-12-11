@@ -261,3 +261,100 @@ function formValidateRegister(){
 
     return true;
 }
+
+function formValidateAddOrder(){
+    let cname=document.getElementById("customername").value;
+    let cnameSpan=document.getElementById("customernamespan");
+    if(cname === ""){
+        cnameSpan.innerText="Customer name is required";
+        return false;
+    }else{
+        cnameSpan.innerText="";
+    }
+    if((cname.length<5) || (cname.length>50)){
+        cnameSpan.innerText="Name should have atleast 5 and maximum 50 characters.";
+        return false;
+    }else{
+        cnameSpan.innerText="";
+    }
+
+    let pname=document.getElementById("productname").value;
+    let pnameSpan=document.getElementById("productnamespan");
+    if(pname === ""){
+        pnameSpan.innerText="Product name is required";
+        return false;
+    }else{
+        pnameSpan.innerText="";
+    }
+    if(pname.length<10){
+        pnameSpan.innerText="Product Name should contain atleast 10 characters";
+        return false;
+    }else{
+        pnameSpan.innerText="";
+    }
+
+    let category=document.getElementById("category").value;
+    let categorySpan=document.getElementById("categoryspan");
+    if(category === ""){
+        categorySpan.innerText="Category is required";
+        return false;
+    }else{
+        categorySpan.innerText="";
+    }
+    if(!(category === "Smartphone" || category === "Wearables" || category === "Laptop" || category === "Audio" || category === "Accessories")){
+        categorySpan.innerText="Category must be in between Smartphone, Wearables, Laptop, Audio, Accessories";
+        return false;
+    }else{
+        categorySpan.innerText="";
+    }
+
+    let quantity=document.getElementById("stockquan").value;
+    let quanSpan=document.getElementById("quantityspan");
+    if(quantity === ""){
+        quanSpan.innerText="Quantity is required";
+        return false;
+    }else{
+        quanSpan.innerText="";
+    }
+    if(quantity<1){
+        quanSpan.innerText="Quantity must be at least 1";
+        return false;
+    }else{
+        quanSpan.innerText="";
+    }
+
+    let status=document.getElementById("orderstatus").value;
+    let statusSpan=document.getElementById("orderstatusspan");
+    if(status === ""){
+        statusSpan.innerText="Status is required";
+        return false;
+    }else{
+        statusSpan.innerText="";
+    }
+
+    let brand=document.getElementById("brand").value;
+    let brandSpan=document.getElementById("brandspan");
+    if(brand === ""){
+        brandSpan.innerText="Brand is required";
+        return false;
+    }else{
+        brandSpan.innerText="";
+    }
+
+    let price=document.getElementById("price").value;
+    let priceSpan=document.getElementById("pricespan");
+    if(price === ""){
+        priceSpan.innerText="Price is required";
+        return false;
+    }else{
+        priceSpan.innerText="";
+    }
+    if(price<=0){
+        priceSpan.innerText="Price must be positive numbers";
+        return false;
+    }else{
+        priceSpan.innerText="";
+    }
+
+    return true;
+}

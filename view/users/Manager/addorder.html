@@ -61,12 +61,12 @@
                 <div>
                     <form onsubmit="return formValidateAddOrder()" action="" id="addform" method="post">
                         <div id="namedes">
-                        <label class="addlabel" for="productname">Customer Name</label>
-                        <input class="addtext" type="text" id="productname" name="productname" required>
+                        <label class="addlabel" for="customername">Customer Name</label>
+                        <input class="addtext" type="text" id="customername" name="customername" required>
+                        <span id="customernamespan" style="color:red; font-weight:bold;"></span>
+                        <label class="addlabel" for="productname">Product Name</label>
+                        <input type="text" id="productname" name="productname" class="addtext"  required>
                         <span id="productnamespan" style="color:red; font-weight:bold;"></span>
-                        <label class="addlabel" for="description">Product Name</label>
-                        <input type="text" name="textarea" class="addtext"  required>
-                        <span id="productnamespan" style="color:red; font-weight:bold;"><?php echo $_GET['areaErr'] ?? '' ?></span>
                         </div>
 
                         <div>
@@ -77,7 +77,7 @@
                         <input class="addtext" type="number" id="stockquan" name="stockquan" required>
                         <span id="quantityspan" style="color:red; font-weight:bold;"></span>
                         <label class="addlabel" for="orderstatus">Status</label>
-                        <select class="addtext" id="orderstatus" name="orderstatus" required>
+                        <select class="addtext" id="orderstatus" name="orderstatus">
                             <option value="" selected>Select status</option>
                             <option value="pending">Pending</option>
                             <option value="processing">Processing</option>
