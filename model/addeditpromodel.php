@@ -41,6 +41,10 @@ class userModel{
 
         if($stock === ""){
             $stockErr = "Stock quantity is required";
+        }else{
+            if($stock < 0){
+                $stockErr = "Quantity must be positive numbers";
+            }
         }
 
         if($brand === ""){
@@ -49,6 +53,10 @@ class userModel{
 
         if($warranty === ""){
             $warrantyErr = "Warranty is required";
+        }else{
+            if($warranty < 0){
+                $warrantyErr = "Warranty must be positive numbers";
+            }
         }
 
         $nameValue = $name;

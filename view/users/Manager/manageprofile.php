@@ -3,10 +3,10 @@
 <head>
     <link rel="icon" href="../../favicon.ico">
     <meta charset="UTF-8">
-    <link rel="stylesheet" href="../../assets/salesmanstyle.css">
+    <link rel="stylesheet" href="../../assets/managerstyle.css">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Manage Profile</title>
-    <script src="../../assets/salesmanscript.js"></script>
+    <script src="../../assets/managerscript.js"></script>
 </head>
 <body id="salesbody">
     <section id="left">
@@ -20,14 +20,14 @@
         </div>
     </header>
     <div>
-        <p id="role">Salesman</p>
+        <p id="role">Manager</p>
     </div>
 
     <div id="navi">
     <nav>
         <div id="dash"><a class="navs" href="salesmandash.php">Overview</a></div>
         <div id="inventory"><a class="navs" href="inventory.php">Inventory</a></div>
-        <div id="notification"><a class="navs" href="notification.php">Notification</a></div>
+        <div id="notification"><a class="navs" href="order.php">Customer Order</a></div>
         <div id="manage"><a id="select" class="navs" href="manageprofile.php">Manage Profile</a></div>
     </nav>
     </div>
@@ -36,7 +36,7 @@
         <div id="proimgdiv"><img id="proimg" src="" alt="profilepicture"></div>
         <div id="identity">
             <h5 class="footele">Name</h5>
-            <p class="footele">Salesman</p>
+            <p class="footele">Manager</p>
         </div>
     </footer>
     </section>
@@ -55,7 +55,7 @@
         <section id="'main">
             <section id="whitecardmanage">
                 <h4 id="cardtitle">Personal Information</h4>
-                <form onsubmit="return formValidateManage()" action="../../../controller/salesmanageprofileformcontroller.php" id="addform" method="post">
+                <form onsubmit="return formValidateManage()" action="../../../controller/managermanageprofileformcontroller.php" id="addform" method="post">
                     <div id="namedes">
                         <label class="addlabel" for="fname">Full Name</label>
                         <input class="addtext" type="text" id="fname" name="fname" value="<?php echo $_GET['nameValue'] ?? '' ?>" required>

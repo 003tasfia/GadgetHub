@@ -43,6 +43,12 @@ function formValidateAdd(){
     }else{
         warrantySpan.innerText="";
     }
+    if(warranty<0){
+        warrantySpan.innerText="Quantity must be positive numbers";
+        return false;
+    }else{
+        warrantySpan.innerText="";
+    }
 
     let category=document.getElementById("category").value;
     let categorySpan=document.getElementById("categoryspan");
@@ -68,11 +74,23 @@ function formValidateAdd(){
     }else{
         priceSpan.innerText="";
     }
+    if(price<0){
+        priceSpan.innerText="Price must be positive numbers";
+        return false;
+    }else{
+        priceSpan.innerText="";
+    }
 
     let quantity=document.getElementById("stockquan").value;
     let quanSpan=document.getElementById("quantityspan");
     if(quantity === ""){
         quanSpan.innerText="Stock quantity is required";
+        return false;
+    }else{
+        quanSpan.innerText="";
+    }
+    if(quantity<0){
+        quanSpan.innerText="Quantity must be positive numbers";
         return false;
     }else{
         quanSpan.innerText="";

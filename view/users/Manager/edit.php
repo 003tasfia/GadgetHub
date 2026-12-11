@@ -2,11 +2,11 @@
 <html lang="en">
 <head>
     <link rel="icon" href="../../favicon.ico">
-    <link rel="stylesheet" href="../../assets/salesmanstyle.css">
+    <link rel="stylesheet" href="../../assets/managerstyle.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Edit Product</title>
-    <script src="../../assets/salesmanscript.js"></script>
+    <script src="../../assets/managerscript.js"></script>
 </head>
 <body id="salesbody">
     <section id="left">
@@ -20,14 +20,14 @@
         </div>
     </header>
     <div>
-        <p id="role">Salesman</p>
+        <p id="role">Manager</p>
     </div>
 
     <div id="navi">
     <nav>
         <div id="dash"><a class="navs" href="salesmandash.php">Overview</a></div>
         <div id="inventory"><a id="select" class="navs" href="inventory.php">Inventory</a></div>
-        <div id="notification"><a class="navs" href="notification.php">Notification</a></div>
+        <div id="notification"><a class="navs" href="order.php">Customer Order</a></div>
         <div id="manage"><a class="navs" href="manageprofile.php">Manage Profile</a></div>
     </nav>
     </div>
@@ -36,7 +36,7 @@
         <div id="proimgdiv"><img id="proimg" src="" alt="profilepicture"></div>
         <div id="identity">
             <h5 class="footele">Name</h5><br>
-            <p class="footele">Salesman</p>
+            <p class="footele">Manager</p>
         </div>
     </footer>
     </section>
