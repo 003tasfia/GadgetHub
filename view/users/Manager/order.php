@@ -125,7 +125,7 @@
                         <td class="inventorytd">4</td>
                         <td class="inventorytd"><div>34,500</div></td>
                         <td class="inventorytd"><div>Pending</div></td>
-                        <td class="inventorytd"><a href="editorder.php">Edit</a><button class="deletebutton">Delete</button></td>
+                        <td class="inventorytd"><a href="editorder.html">Edit</a><button class="deletebutton">Delete</button></td>
                     </tr>
                     <tr class="inventorytr">
                         <td class="inventorytd"><b>GH-40841</b></td>
@@ -134,7 +134,7 @@
                         <td class="inventorytd">4</td>
                         <td class="inventorytd"><div>34,500</div></td>
                         <td class="inventorytd"><div>Pending</div></td>
-                        <td class="inventorytd"><a href="editorder.php">Edit</a><button class="deletebutton">Delete</button></td>
+                        <td class="inventorytd"><a href="editorder.html">Edit</a><button class="deletebutton">Delete</button></td>
                     </tr>
                 </table>
             </div>
