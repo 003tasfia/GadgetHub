@@ -77,7 +77,7 @@
                         <input class="addtext" type="number" id="stockquan" name="stockquan" required>
                         <span id="quantityspan" style="color:red; font-weight:bold;"></span>
                         <label class="addlabel" for="orderstatus">Status</label>
-                        <select class="addtext" id="orderstatus" name="orderstatus">
+                        <select class="addtext" id="orderstatus" name="orderstatus" required>
                             <option value="" selected>Select status</option>
                             <option value="pending">Pending</option>
                             <option value="processing">Processing</option>
