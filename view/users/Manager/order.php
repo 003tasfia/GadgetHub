@@ -57,7 +57,7 @@
                 <h3>Customer Orders</h3>
             </div>
             <div>
-                <a id="addpro" href="addorder.php">Add Order</a>
+                <a id="addpro" href="addorder.html">Add Order</a>
             </div>
             </section>
 
@@ -65,7 +65,18 @@
             <div class="statbox" id="product">
                 <div class="space"><pre>   </pre></div>
                 <div class="info">
-                    <p>Order Pending</p>
+                    <p>Processing</p>
+                </div>
+                <br>
+                <div class="info">
+                    <h3>8</h3>
+                </div>
+            </div>
+
+            <div class="statbox" id="product">
+                <div class="space"><pre>   </pre></div>
+                <div class="info">
+                    <p>Pending</p>
                 </div>
                 <br>
                 <div class="info">
@@ -81,6 +92,17 @@
                 <br>
                 <div class="info">
                     <h3>71</h3>
+                </div>
+            </div>
+
+            <div class="statbox" id="product">
+                <div class="space"><pre>   </pre></div>
+                <div class="info">
+                    <p>Delivered</p>
+                </div>
+                <br>
+                <div class="info">
+                    <h3>86</h3>
                 </div>
             </div>
             </section>
