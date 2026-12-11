@@ -5,7 +5,7 @@
     <link rel="stylesheet" href="../../assets/managerstyle.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Notifications</title>
+    <title>Customer Order</title>
 </head>
 <body id="salesbody">
     <section id="left">
@@ -43,7 +43,7 @@
     <section id="right">
         <header id="rightheader">
             <div>
-                <h3 id="pagename">Notifications</h3>
+                <h3 id="pagename">Customer Orders</h3>
                 <p id="pageintro">Here's what you need to know</p>
             </div>
             <div id="signoutdiv">
@@ -52,18 +52,74 @@
         </header>
 
         <section id="main">
-            <div id="notihead">All Notifications</div>
-            <div id="noticollections">
-            <section class="noticard">
-                <div class="notititle"><strong>Low Stock Alert</strong></div>
-                <div class="notitext">Aerobook 14 is down to 3 units. Consider restocking.</div>
-                <div class="time"></div>
+            <section id="secondsec">
+            <div id="proinven">
+                <h3>Customer Orders</h3>
+            </div>
+            <div>
+                <a id="addpro" href="addorder.php">Add Order</a>
+            </div>
             </section>
+
+            <section id="stats">
+            <div class="statbox" id="product">
+                <div class="space"><pre>   </pre></div>
+                <div class="info">
+                    <p>Order Pending</p>
+                </div>
+                <br>
+                <div class="info">
+                    <h3>86</h3>
+                </div>
             </div>
 
-            <section id="loadmore">
-                <div>Load More</div>
+            <div class="statbox" id="instock">
+                <div class="space"><pre>   </pre></div>
+                <div class="info">
+                    <p>Shipped</p>
+                </div>
+                <br>
+                <div class="info">
+                    <h3>71</h3>
+                </div>
+            </div>
             </section>
+
+            <div id="table">
+                <table id="inventorytable">
+                    <tr class="inventorytr">
+                        <th class="inventoryth">ORDER ID</th>
+                        <th class="inventoryth">CUSTOMER</th>
+                        <th class="inventoryth">PLACED</th>
+                        <th class="inventoryth">ITEMS</th>
+                        <th class="inventoryth">TOTAL</th>
+                        <th class="inventoryth">STATUS</th>
+                        <th class="inventoryth">ACTION</th>
+                    </tr>
+                    <tr class="inventorytr">
+                        <td class="inventorytd"><b>GH-40841</b></td>
+                        <td class="inventorytd">Mr. Rahman</td>
+                        <td class="inventorytd">Wednesday, 10.42 AM</td>
+                        <td class="inventorytd">4</td>
+                        <td class="inventorytd"><div>34,500</div></td>
+                        <td class="inventorytd"><div>Pending</div></td>
+                        <td class="inventorytd"><a href="editorder.php">Edit</a><button class="deletebutton">Delete</button></td>
+                    </tr>
+                    <tr class="inventorytr">
+                        <td class="inventorytd"><b>GH-40841</b></td>
+                        <td class="inventorytd">Mr. Rahman</td>
+                        <td class="inventorytd">Wednesday, 10.42 AM</td>
+                        <td class="inventorytd">4</td>
+                        <td class="inventorytd"><div>34,500</div></td>
+                        <td class="inventorytd"><div>Pending</div></td>
+                        <td class="inventorytd"><a href="editorder.php">Edit</a><button class="deletebutton">Delete</button></td>
+                    </tr>
+                </table>
+            </div>
+
+            <div id="showAll">
+                <button>Show All</button>
+            </div>
         </section>
     </section>
 
