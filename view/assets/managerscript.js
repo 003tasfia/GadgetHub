@@ -53,14 +53,7 @@ function formValidateAdd(){
     let category=document.getElementById("category").value;
     let categorySpan=document.getElementById("categoryspan");
     if(category === ""){
-        categorySpan.innerText="Category is required";
-        return false;
-    }else{
-        categorySpan.innerText="";
-    }
-
-    if(!(category === "Smartphone" || category === "Wearables" || category === "Laptop" || category === "Audio" || category === "Accessories")){
-        categorySpan.innerText="Category must be in between Smartphone, Wearables, Laptop, Audio, Accessories";
+        categorySpan.innerText="Select a category";
         return false;
     }else{
         categorySpan.innerText="";
@@ -296,13 +289,7 @@ function formValidateAddOrder(){
     let category=document.getElementById("category").value;
     let categorySpan=document.getElementById("categoryspan");
     if(category === ""){
-        categorySpan.innerText="Category is required";
-        return false;
-    }else{
-        categorySpan.innerText="";
-    }
-    if(!(category === "Smartphone" || category === "Wearables" || category === "Laptop" || category === "Audio" || category === "Accessories")){
-        categorySpan.innerText="Category must be in between Smartphone, Wearables, Laptop, Audio, Accessories";
+        categorySpan.innerText="Select a category";
         return false;
     }else{
         categorySpan.innerText="";

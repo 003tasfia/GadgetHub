@@ -71,7 +71,14 @@
 
                         <div>
                         <label class="addlabel" for="category">Category</label>
-                        <input class="addtext" type="text" id="category" name="category" required>
+                        <select class="addtext" id="category" name="category" required>
+                            <option value="" selected>Select category</option>
+                            <option value="smartphone">Smartphone</option>
+                            <option value="laptop">Laptop</option>
+                            <option value="wearables">Wearables</option>
+                            <option value="audio">Audio</option>
+                            <option value="accessories">Accessories</option>
+                        </select>
                         <span id="categoryspan" style="color:red; font-weight:bold;"></span>
                         <label class="addlabel" for="stockquan">Quantity</label>
                         <input class="addtext" type="number" id="stockquan" name="stockquan" required>
