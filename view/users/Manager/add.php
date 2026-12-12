@@ -71,7 +71,14 @@
 
                         <div>
                         <label class="addlabel" for="category">Category</label>
-                        <input class="addtext" type="text" id="category" name="category" value="<?php echo $_GET['categoryValue'] ?? '' ?>" required>
+                        <select class="addtext" id="category" name="category" required>
+                            <option value="" selected>Select status</option>
+                            <option value="smartphone">Smartphone</option>
+                            <option value="laptop">Laptop</option>
+                            <option value="wearables">Wearables</option>
+                            <option value="audio">Audio</option>
+                            <option value="accessories">Accessories</option>
+                        </select>
                         <span id="categoryspan" style="color:red; font-weight:bold;"><?php echo $_GET['categoryErr'] ?? '' ?></span>
                         <label class="addlabel" for="price">Selling Price (BDT)</label>
                         <input class="addtext" type="number" id="price" name="price" value="<?php echo $_GET['priceValue'] ?? '' ?>" required>
