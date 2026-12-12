@@ -28,7 +28,7 @@
         <div id="dash"><a class="navs" href="managerdash.php">Overview</a></div>
         <div id="inventory"><a class="navs" href="inventory.php">Inventory</a></div>
         <div id="order"><a class="navs" href="order.php">Customer Order</a></div>
-        <div id="category"><a id="select" class="navs" href="category.html">Category</a></div>
+        <div id="category"><a id="select" class="navs" href="category.php">Category</a></div>
         <div id="manage"><a class="navs" href="manageprofile.php">Manage Profile</a></div>
     </nav>
     </div>
@@ -61,7 +61,7 @@
                 <h3>Category</h3>
             </div>
             <div>
-                <a id="addpro" href="addcategory.html">Add Category</a>
+                <a id="addpro" href="addcategory.php">Add Category</a>
             </div>
             </section>
 
@@ -73,23 +73,23 @@
                     </tr>
                     <tr class="inventorytr">
                         <td class="inventorytd"><b>Smartphone</b></td>
-                        <td class="inventorytd"><a href="editcategory.html">Edit</a><button class="deletebutton">Delete</button></td>
+                        <td class="inventorytd"><a href="editcategory.php">Edit</a><button class="deletebutton">Delete</button></td>
                     </tr>
                     <tr class="inventorytr">
                         <td class="inventorytd"><b>Laptop</b></td>
-                        <td class="inventorytd"><a href="editcategory.html">Edit</a><button class="deletebutton">Delete</button></td>
+                        <td class="inventorytd"><a href="editcategory.php">Edit</a><button class="deletebutton">Delete</button></td>
                     </tr>
                     <tr class="inventorytr">
                         <td class="inventorytd"><b>Wearables</b></td>
-                        <td class="inventorytd"><a href="editcategory.html">Edit</a><button class="deletebutton">Delete</button></td>
+                        <td class="inventorytd"><a href="editcategory.php">Edit</a><button class="deletebutton">Delete</button></td>
                     </tr>
                     <tr class="inventorytr">
                         <td class="inventorytd"><b>Audio</b></td>
-                        <td class="inventorytd"><a href="editcategory.html">Edit</a><button class="deletebutton">Delete</button></td>
+                        <td class="inventorytd"><a href="editcategory.php">Edit</a><button class="deletebutton">Delete</button></td>
                     </tr>
                     <tr class="inventorytr">
                         <td class="inventorytd"><b>Gaming</b></td>
-                        <td class="inventorytd"><a href="editcategory.html">Edit</a><button class="deletebutton">Delete</button></td>
+                        <td class="inventorytd"><a href="editcategory.php">Edit</a><button class="deletebutton">Delete</button></td>
                     </tr>
                 </table>
             </div>
