@@ -345,3 +345,16 @@ function formValidateAddOrder(){
 
     return true;
 }
+
+function formValidateCategory(){
+    let category = document.getElementById("categoryname").value;
+    let categorySpan = document.getElementById("categorynamespan");
+    if(category === ""){
+        categorySpan.innerText = "Category is required";
+        return false;
+    }else{
+        categorySpan.innerText = "";
+    }
+
+    return true;
+}

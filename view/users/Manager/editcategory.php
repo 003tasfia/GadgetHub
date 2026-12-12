@@ -60,7 +60,7 @@
                 </div>
 
                 <div>
-                    <form onsubmit="return formValidateCategory()" action="../../../controller/addcategorycontroller.php" id="addform" method="post">
+                    <form onsubmit="return formValidateCategory()" action="../../../controller/editcategorycontroller.php" id="addform" method="post">
                         <div id="namedes">
                         <label class="addlabel" for="categoryname">Category Name</label>
                         <input class="addtext" type="text" id="categoryname" name="categoryname" required>
