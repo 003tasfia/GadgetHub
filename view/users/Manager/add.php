@@ -72,7 +72,7 @@
                         <div>
                         <label class="addlabel" for="category">Category</label>
                         <select class="addtext" id="category" name="category" required>
-                            <option value="" selected>Select status</option>
+                            <option value="" selected>Select category</option>
                             <option value="smartphone">Smartphone</option>
                             <option value="laptop">Laptop</option>
                             <option value="wearables">Wearables</option>
