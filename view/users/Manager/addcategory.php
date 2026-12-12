@@ -63,8 +63,8 @@
                     <form onsubmit="return formValidateCategory()" action="../../../controller/addcategorycontroller.php" id="addform" method="post">
                         <div id="namedes">
                         <label class="addlabel" for="categoryname">Category Name</label>
-                        <input class="addtext" type="text" id="categoryname" name="categoryname" required>
-                        <span id="categorynamespan" style="color:red; font-weight:bold;"></span>
+                        <input class="addtext" type="text" id="categoryname" name="categoryname" value="<?php echo $_GET["categoryValue"] ?? '' ?>" required>
+                        <span id="categorynamespan" style="color:red; font-weight:bold;"><?php echo $_GET["categoryErr"] ?? '' ?></span>
                         </div>
 
                         <div id="addsubmit">
