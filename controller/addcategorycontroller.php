@@ -5,7 +5,7 @@ $errors_and_values = $modelObj -> validateForm($_POST["category"]);
 extract($errors_and_values['errors']);
 extract($errors_and_values['values']);
 
-if(categoryErr === ""){
+if($categoryErr === ""){
     //add in db
     header("Location: ../view/users/Manager/addcategory.php");
 }else{
