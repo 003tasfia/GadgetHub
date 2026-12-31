@@ -13,3 +13,6 @@ CREATE TABLE IF NOT EXISTS users (
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
 
+INSERT INTO users (name, email, phone, password, role) VALUES
+('Demo Manager', 'manager@gadgethub.com', '01700000000',
+ '$2y$10$JW/kDmHLpbY9Nq1E40jlculZBCLzj9A1VZu77UYFVfoZ.3dBICqJa', 'manager');
