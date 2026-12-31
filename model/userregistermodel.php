@@ -1,5 +1,13 @@
 <?php
+require_once("../db/DBconn.php");
 class UserModel{
+
+    private $conn;
+
+    public function __construct(){
+        $db = new DBconn();
+        $this->conn = $db->connect();
+    }
 
     function cleanInput($value){
         $value = trim($value);
@@ -83,6 +91,18 @@ class UserModel{
             'errors' => ["nameErr" => $nameErr, "emailErr" => $emailErr, "phoneErr" => $phoneErr, "passwordErr" => $passwordErr, "confirmpassErr" => $confirmpassErr],
             'values' => ["nameValue" => $nameValue, "emailValue" => $emailValue, "phoneValue" => $phoneValue, "passwordValue" => $passwordValue, "confirmpassValue" => $confirmpassValue]
         ];
+    }
+
+    function registerdatabase($name, $email, $phone, $password){
+        $hash_pass = password_hash($password, PASSWORD_DEFAULT);
+        $sql = "INSERT INTO users(`name`, `email`, `phone`, `password`, `role`) VALUES('$name', '$email', '$phone', '$hash_pass', 'customer');";
+        $result = $this->conn->query($sql);
+        
+        if($result){
+            return true;
+        }else{
+            return false;
+        }
     }
 }
 ?>
