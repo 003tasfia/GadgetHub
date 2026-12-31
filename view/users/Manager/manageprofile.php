@@ -1,3 +1,11 @@
+<?php
+session_start();
+if(($_SESSION["role"] ?? "") !== "manager"){
+    header("Location: ../login.php");
+    exit;
+}
+?>
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -36,7 +44,7 @@
     <footer id="leftfooter">
         <div id="proimgdiv"><img id="proimg" src="" alt="profilepicture"></div>
         <div id="identity">
-            <h5 class="footele">Name</h5>
+            <h5 class="footele"><?php echo htmlspecialchars($_SESSION["name"]); ?></h5>
             <p class="footele">Manager</p>
         </div>
     </footer>
