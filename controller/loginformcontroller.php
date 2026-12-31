@@ -15,11 +15,11 @@ if($emailErr === "" && $passwordErr === ""){
         $_SESSION['role'] = $role;
 
         if($role === "customer"){
-            header("Location: ../view/users/Customer/customerdashboard.php");
+            header("Location: ../view/users/Customer/customerdashboard.html");
         }else if($role === "manager"){
             header("Location: ../view/users/Manager/managerdash.php");
         }else if($role === "admin"){
-            header("Location: ../view/users/Admin/admin-dashboard.php");
+            header("Location: ../view/users/Admin/admin-dashboard.html");
         }
         exit();
     }else{
