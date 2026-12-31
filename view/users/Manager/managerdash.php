@@ -43,7 +43,7 @@ if(($_SESSION["role"] ?? "") !== "manager"){
     <footer id="leftfooter">
         <div id="proimgdiv"><img id="proimg" src="" alt="profilepicture"></div>
         <div id="identity">
-            <h5 class="footele"><?php echo htmlspecialchars($_SESSION["name"]); ?></h5>
+            <h5 class="footele"><?php echo htmlspecialchars($_SESSION['name_value']); ?></h5>
             <p class="footele">Manager</p>
         </div>
     </footer>
