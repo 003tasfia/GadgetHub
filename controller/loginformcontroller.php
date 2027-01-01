@@ -10,12 +10,11 @@ if($emailErr === "" && $passwordErr === ""){
     $role = $userModelObj -> logindatabase( $_POST["email"], $_POST["password"]);
     if($role !== ""){
         session_regenerate_id(true);
-        $role = $user['role'];
         $_SESSION['logged_in'] = true;
-        $_SESSION['name'] = $user['name'];
+        $_SESSION['name'] = $role['name'];
         $_SESSION['email'] = $emailValue;
         $_SESSION['last_login'] = date("d-M-Y H:i:s", time());
-        $_SESSION['role'] = $role;
+        $_SESSION['role'] = $role['role'];
 
         if($role === "customer"){
             header("Location: ../view/users/Customer/customerdashboard.html");
