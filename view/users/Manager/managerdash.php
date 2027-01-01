@@ -1,6 +1,6 @@
 <?php
 session_start();
-if(($_SESSION["role"] ?? "") !== "manager"){
+if(!isset($_SESSION['logged_in']) || $_SESSION['role'] !== 'manager'){
     header("Location: ../login.php");
     exit;
 }
@@ -43,7 +43,7 @@ if(($_SESSION["role"] ?? "") !== "manager"){
     <footer id="leftfooter">
         <div id="proimgdiv"><img id="proimg" src="" alt="profilepicture"></div>
         <div id="identity">
-            <h5 class="footele"><?php echo htmlspecialchars($_SESSION['name_value'] ?? ''); ?></h5>
+            <h5 class="footele"><?php echo htmlspecialchars($_SESSION['name'] ?? ''); ?></h5>
             <p class="footele">Manager</p>
         </div>
     </footer>
@@ -56,7 +56,7 @@ if(($_SESSION["role"] ?? "") !== "manager"){
                 <p id="pageintro">Welcome back. Here's what's happening today.</p>
             </div>
             <div id="signoutdiv">
-                <a id="signout" href="../../index.php">Sign out</a>
+                <a id="signout" href="../../../controller/logoutController.php">Sign out</a>
             </div>
         </header>
 

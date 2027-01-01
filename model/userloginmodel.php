@@ -36,7 +36,7 @@ class userModel{
     }
 
     function logindatabase($email, $password){
-        $sql = "SELECT email, password, role FROM users where email = '$email';";
+        $sql = "SELECT name, email, password, role FROM users where email = '$email';";
         $result = $this->conn->query($sql);
         
         if($result->num_rows>0){
@@ -45,7 +45,7 @@ class userModel{
 
                 $password_matched = password_verify($password, $hash);
                 if($password_matched){
-                    return $row['role'];
+                    return $row;
                 }else{
                     return "";
                 }
